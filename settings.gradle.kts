@@ -45,6 +45,7 @@ sequenceOf(
     "GeoIP",
     "Protect",
     "Spawn",
+    "TargetSelectors",
     "XMPP",
 ).forEach {
     include(":EssentialsX$it")

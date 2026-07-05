@@ -1,0 +1,14 @@
+name: EssentialsTargetSelectors
+main: com.earth2me.essentials.selectors.EssentialsXTargetSelectors
+# Note to developers: This next line cannot change, or the automatic versioning system will break.
+version: ${full.version}
+website: https://essentialsx.net/
+description: EssentialsX Discord addon which allows you link your Minecraft and Discord accounts together.
+authors: [DogLoverPink, joebobstevedave]
+softdepend: [Essentials]
+api-version: 1.13
+api: 1.20.5
+permissions:
+  essxselectors.use:
+    description: Allows the user to user '@' selectors
+
